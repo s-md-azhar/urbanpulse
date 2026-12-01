@@ -8,20 +8,20 @@
   "val_samples": 8,
   "train_val_samples": 47,
   "test_samples": 12,
-  "val_mae": 13.55,
-  "train_val_mae": 1.15,
-  "test_mae": 13.74,
-  "naive_baseline_mae": 18.23,
-  "delta_vs_baseline_pct": 24.7,
+  "val_mae": 12.11,
+  "train_val_mae": 1.2,
+  "test_mae": 13.54,
+  "naive_baseline_mae": 17.36,
+  "delta_vs_baseline_pct": 22.0,
   "beats_baseline": true,
-  "performance_summary": "Beats persistence baseline by 24.7%",
+  "performance_summary": "Beats persistence baseline by 22.0%",
   "hyperparameter_selection": {
     "method": "Chronological Validation Set Grid Search (Zero Test Peeking)",
     "train_window_days": 39,
     "val_window_days": 8,
     "test_window_days": 12,
     "winning_config_name": "depth_3_leaf_3",
-    "aggregate_val_mae": 16.25
+    "aggregate_val_mae": 16.41
   },
   "hyperparameters": {
     "random_state": 42,
@@ -31,7 +31,7 @@
     "max_iter": 100,
     "missing_values_strategy": "native_histogram_binning"
   },
-  "trained_at": "2026-11-30T13:20:27.161441+00:00",
+  "trained_at": "2026-12-01T20:48:03.649625+00:00",
   "features": [
     "avg_us_aqi",
     "lag_1d_aqi",
