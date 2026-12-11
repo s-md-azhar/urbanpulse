@@ -1,6 +1,6 @@
 {
   "pipeline_name": "UrbanPulse Lakehouse",
-  "last_refresh_timestamp": "2026-12-10T17:58:01.597850Z",
+  "last_refresh_timestamp": "2026-12-11T19:18:01.965709Z",
   "status": "HEALTHY",
   "quality_gate_passed": true,
   "layers": {
