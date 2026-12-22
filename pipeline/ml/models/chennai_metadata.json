@@ -8,20 +8,20 @@
   "val_samples": 8,
   "train_val_samples": 47,
   "test_samples": 12,
-  "val_mae": 13.97,
-  "train_val_mae": 1.76,
-  "test_mae": 14.68,
-  "naive_baseline_mae": 14.68,
-  "delta_vs_baseline_pct": 0.0,
+  "val_mae": 7.23,
+  "train_val_mae": 1.75,
+  "test_mae": 11.79,
+  "naive_baseline_mae": 12.72,
+  "delta_vs_baseline_pct": 7.4,
   "beats_baseline": true,
-  "performance_summary": "Beats persistence baseline by 0.0%",
+  "performance_summary": "Beats persistence baseline by 7.4%",
   "hyperparameter_selection": {
     "method": "Chronological Validation Set Grid Search (Zero Test Peeking)",
     "train_window_days": 39,
     "val_window_days": 8,
     "test_window_days": 12,
     "winning_config_name": "leaf_5_lr_05",
-    "aggregate_val_mae": 12.35
+    "aggregate_val_mae": 11.22
   },
   "hyperparameters": {
     "random_state": 42,
@@ -31,7 +31,7 @@
     "max_iter": 100,
     "missing_values_strategy": "native_histogram_binning"
   },
-  "trained_at": "2026-12-21T10:21:53.603343+00:00",
+  "trained_at": "2026-12-22T10:00:13.559573+00:00",
   "features": [
     "avg_us_aqi",
     "lag_1d_aqi",
